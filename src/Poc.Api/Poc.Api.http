@@ -1,0 +1,7 @@
+@Poc.Api_HostAddress = http://localhost:5102
+@Poc = variable value
+
+GET {{Poc.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
